@@ -113628,3 +113628,1521 @@
 \phs004678\analysis\TREATMENT_SURGERY\
 \phs004678\procedures\RANDOM_ID\
 \phs004678\readmissions\RANDOM_ID\
+\phs003768\RECOVER_Autopsy\Autopsy_findings\pathologist_report\path_rep_codd\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms\ps_faintdiagnosis\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms\ps_goofydiagnosis\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms\ps_mouthdiagnosis\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms\ps_racingdiagnosis\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms\ps_vomitsevere\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Anxiety Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Depression Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_any\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_death\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_dur\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_freq\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_peri\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_peridur\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_post\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_pre\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_punk\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Disorientation or Goofiness Section\ps2_goofy_wors\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Fatigue Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Fertility Section\ps2_fertility_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Flushing Section\ps2_flushing_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Hair Loss Section\ps2_bald_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Menstrual Section\ps2_menstrual_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Paralysis Section\ps2_paralysis_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Senses Section\ps2_sense_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Skin Section\ps2_skin_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Skipped Heart Beats Section\ps2_skipped_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Sleep Disturbance Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Sleep Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Stress Section\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Stress Section\ps2_stress_wors\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vision - Light Sensitivity Section\ps2_lightsens_attr\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_any\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_death\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_dur\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_freq\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_peri\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_peridur\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_post\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_pre\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_punk\
+\phs003768\RECOVER_Autopsy\clinical_overview\clinical_overview_part_3_symptoms_v2\Vomiting Section\ps2_vomit_wors\
+\phs003768\RECOVER_Autopsy\demographics\withdraw_date_demo\
+\phs003461\RECOVER_Caregiver\biospecimens\pc_saliva_ship_date\
+\phs003461\RECOVER_Caregiver\biospecimens\pc_tasso_ship_date\
+\phs003461\RECOVER_Caregiver\demographics\deceased_date_demo_ca\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_13\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_13\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_13\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_13\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_17\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_17\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_17\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_17\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_18\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_18\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_18\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_18\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_20\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_20\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_20\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_20\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_3\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_6\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_6\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_6\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_dsm\dsm5crossad_6\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_1\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_2\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_2score\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_3\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_4\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_5\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_6\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_7\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_gad\gad_7score\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_phq\phq_6\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_phq\phq_6\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_phq\phq_6\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\caregiver_wellbeing\cw_phq\phq_6\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_anxious_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_anxious_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_anxious_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_dizzy_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_dizzy_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_dizzy_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_faint_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_faint_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_faint_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearcrowd_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearcrowd_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearcrowd_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearpeople_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearpeople_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_fearpeople_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hallucinate_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hallucinate_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hallucinate_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hotcold_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hotcold_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_hotcold_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_insomnia_lt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_lowenergy_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_lowenergy_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_lowenergy_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_memory_lt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_nausea_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_nausea_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_nausea_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palpexer_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palpexer_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palpexer_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palprest_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palprest_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_palprest_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_phobia_lt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_sad_lt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_tingly_lt\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_tingly_lt\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\Problems/Symptoms lasting > 4 weeks since last sur\psfu_tingly_lt\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_anxious_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_dizzy_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_faint_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_fearcrowd_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_fearpeople_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_hallucinate_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_hotcold_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_insomnia_curr\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_lowenergy_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_memory_curr\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_nausea_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_palpexer_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_palprest_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_phobia_curr\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_sad_curr\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_curr\ps_tingly_curr\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_anxious_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_dizzy_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_faint_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_fearcrowd_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_fearpeople_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_hallucinate_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_hotcold_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_insomnia_ilt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_lowenergy_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_memory_ilt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_nausea_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_palpexer_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_palprest_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_phobia_ilt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_sad_ilt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_lt\ps_tingly_ilt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_anxious_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_dizzy_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_faint_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_fearcrowd_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_fearpeople_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_hallucinate_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_hotcold_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_insomnia_nlt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_lowenergy_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_memory_nlt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_nausea_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_palpexer_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_palprest_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_phobia_nlt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_sad_nlt\
+\phs003461\RECOVER_Caregiver\rcsurveys\covid_symptoms\ps_pnlt\ps_tingly_nlt\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finassss\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finassss\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finassss\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finassss\6month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finassss\baseline\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finasssuppss\12month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finasssuppss\24month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finasssuppss\36month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finasssuppss\6month\
+\phs003461\RECOVER_Caregiver\rcsurveys\household_social_determinants_of_health\hsdoh_hf\sdoh_finasssuppss\baseline\
+\phs003461\RECOVER_Congenital\biospecimens\Inventory of Ordered Kits\pc_tasso_ship_date\
+\phs003461\RECOVER_Congenital\demographics\enroll_zip_code_demo_co\
+\phs003461\RECOVER_Congenital\rcn_clinassessments\dp4\Cognitive subtest scores\
+\phs003461\RECOVER_Congenital\rcn_clinassessments\dp4\Cognitive subtest scores\dp4_cogpct\
+\phs003461\RECOVER_Congenital\rcn_clinassessments\dp4\Cognitive subtest scores\dp4_cograw\
+\phs003461\RECOVER_Congenital\rcn_clinassessments\dp4\Cognitive subtest scores\dp4_cogstd\
+\phs003461\RECOVER_Congenital\rcnsurveys\child_current_health_status\cchs_cannabis\
+\phs003461\RECOVER_Congenital\rcnsurveys\child_social_determinants_of_health\sdoh_income\sdoh_finassss\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\child_social_determinants_of_health\sdoh_income\sdoh_finasssuppss\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_health_consequences\hcq_iep_yn\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearpeople_lt\24month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearpeople_lt\36month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearpeople_lt\48month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearsep_lt\12month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearsep_lt\18month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearsep_lt\24month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearsep_lt\36month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_fearsep_lt\48month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_hotcold_lt\36month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_hotcold_lt\48month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_insomnia_lt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_lowenergy_lt\36month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_lowenergy_lt\48month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_memory_lt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_nausea_lt\12month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_nausea_lt\18month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_nausea_lt\24month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_nausea_lt\36month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_nausea_lt\48month\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\psfu_misstime\psfu_phobia_lt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_fearpeople_curr\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_fearsep_curr\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_hotcold_curr\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_insomnia_curr\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_lowenergy_curr\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_memory_curr\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_nausea_curr\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_curr\ps_phobia_curr\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_fearpeople_ilt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_fearsep_ilt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_hotcold_ilt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_insomnia_ilt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_lowenergy_ilt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_memory_ilt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_nausea_ilt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_ilt\ps_phobia_ilt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_fearpeople_nlt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_fearsep_nlt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_hotcold_nlt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_insomnia_nlt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_lowenergy_nlt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_memory_nlt\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_nausea_nlt\enrollment\
+\phs003461\RECOVER_Congenital\rcnsurveys\covid_symptoms\rcn_ps_nlt\ps_phobia_nlt\
+\phs003461\RECOVER_Congenital\rcnsurveys\demographics\demo_birthplace\
+\phs003461\RECOVER_Pediatrics\biospecimens\Inventory of Ordered Kits\pc_saliva_ship_date\
+\phs003461\RECOVER_Pediatrics\biospecimens\Inventory of Ordered Kits\pc_tasso_ship_date\
+\phs003461\RECOVER_Pediatrics\biospecimens\pc_kit_date_time\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_agoraphobia\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_alcohol\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_anorexia\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_bulimia\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_gad\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_manic\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_panic\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_psychotic\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\mini_summary\MINI\mini_ptsd\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmdrraw\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmdrscl\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmdryn\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmdt\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmips\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmipsv2\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmiraw\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmiscl\
+\phs003461\RECOVER_Pediatrics\pdCAflder_tier3\neurocognitive_and_wellbeing_assessments\Wide Range Assessment of Memory and Learning 3 - Picture Memory\ncwb_pmyn\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsortacss\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsortpct\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsortraw\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsorttscore\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsorttscorena\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\List Sorting Working Memory Test\nih_listsortyn\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcompacss\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcompcomp\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcomppct\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcompraw\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcomptscore\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcomptscorena\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Pattern Comparison Processing Speed Test\nih_patcompyn\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqacss\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqcomp\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqpct\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqraw\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqtheta\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqtscore\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqtscorena\
+\phs003461\RECOVER_Pediatrics\pdclassmts2\nih_toolbox\Picture Sequence Memory Test\nih_picseqyn\
+\phs003461\RECOVER_Pediatrics\pdenroll_consent\end_of_participation\Data and/or Specimen Retention\
+\phs003461\RECOVER_Pediatrics\pdenroll_consent\end_of_participation\Data and/or Specimen Retention\eop_letter\
+\phs003461\RECOVER_Pediatrics\pdenroll_consent\end_of_participation\Data and/or Specimen Retention\eop_ptreason\
+\phs003461\RECOVER_Pediatrics\pdenroll_consent\end_of_participation\Data and/or Specimen Retention\eop_withdrawconsent\
+\phs003461\RECOVER_Pediatrics\pdenroll_consent\end_of_participation\Data and/or Specimen Retention\eop_withdrawsamples\
+\phs003461\RECOVER_Pediatrics\pdflder_tier3\cpet\cpet_screening\cpetscr_depaul1sev\visit_1_arm_6\
+\phs003461\RECOVER_Pediatrics\pdflder_tier3\cpet\cpet_screening\cpetscr_depaul1sev\visit_2_arm_6\
+\phs003461\RECOVER_Pediatrics\pdflder_tier3\cpet\cpet_screening\cpetscr_depaul5sev\visit_1_arm_6\
+\phs003461\RECOVER_Pediatrics\pdflder_tier3\cpet\cpet_screening\cpetscr_depaul5sev\visit_2_arm_6\
+\phs003461\RECOVER_Pediatrics\pdflder_tier3\eeg\eeg_reading_center\Research Read\eegrc_sleep\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul1sevya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul1sevya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul1sevya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul1sevya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul5sevya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul5sevya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul5sevya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_activityrelated_symptoms\aasr_depaul5sevya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_fatigue_ilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_fatigue_nlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_fatigue_sev\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_ilt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_ilt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_ilt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_ilt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_nlt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_nlt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_nlt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_nlt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_sev\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_sev\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_sev\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_smellsick_sev\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_tired_ilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_tired_nlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_tired_sev\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_unrefresh_sev\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_unrefresh_sev\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_unrefresh_sev\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pas_unrefresh_sev\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pasfu_fatigue_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pasfu_smellsick_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pasfu_smellsick_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pasfu_smellsick_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\additional_symptoms\pasfu_tired_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_appetite\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_sad\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_scared\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_scared\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_scared\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_scared\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_sleep\
+\phs003461\RECOVER_Pediatrics\pdsurveys\adolescent_wellbeing\rcadsado_tired\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_13ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_17ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_18ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_20ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_3ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\Problems during the past TWO (2) WEEKS:\dsm5crossad_6ya\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finassss\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_social_determinants_of_health\sdoh_fin\sdoh_finasssuppss\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_appetite\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_sad\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_scared\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_scared\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_scared\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_scared\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_sleep\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\rcads_tired\
+\phs003461\RECOVER_Pediatrics\pdsurveys\child_wellbeing\sdq_adhd\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_health_consequences\hcq_srv\hcq_iep_yn\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_health_consequences\hcq_srv\hcq_iep_ynya\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_anxious_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_anxious_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_anxious_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_anxious_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_dizzy_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_dizzy_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_dizzy_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_dizzy_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_faint_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_faint_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_faint_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_faint_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearcrowd_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearcrowd_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearcrowd_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearcrowd_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearpeople_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearpeople_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearpeople_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearpeople_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearsep_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearsep_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearsep_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_fearsep_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hallucinate_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hallucinate_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hallucinate_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hallucinate_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hotcold_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hotcold_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hotcold_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_hotcold_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_insomnia_awk\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_lowenergy_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_lowenergy_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_lowenergy_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_lowenergy_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_memory_awk\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_nausea_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_nausea_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_nausea_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_nausea_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palpexer_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palpexer_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palpexer_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palpexer_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palprest_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palprest_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palprest_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_palprest_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_phobia_awk\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_sad_awk\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_tingly_awk\Acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_tingly_awk\Acute week 2\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_tingly_awk\Acute week 4\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_2_4_wk\ps_tingly_awk\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_anxious_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_dizzy_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_faint_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_fearcrowd_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_fearpeople_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_fearsep_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_hallucinate_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_hotcold_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_insomnia_a84\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_lowenergy_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_memory_a84\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_nausea_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_palpexer_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_palprest_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_phobia_a84\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_sad_a84\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_a84\ps_tingly_a84\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_anxious_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_anxious_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_dizzy_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_dizzy_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_faint_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_faint_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearcrowd_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearcrowd_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearpeople_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearpeople_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearsep_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_fearsep_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_hallucinate_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_hallucinate_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_hotcold_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_hotcold_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_insomnia_curr\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_lowenergy_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_lowenergy_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_memory_curr\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_nausea_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_nausea_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_palpexer_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_palpexer_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_palprest_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_palprest_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_phobia_curr\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_sad_curr\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_tingly_curr\Acute week 8\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_curr\ps_tingly_curr\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_anxious_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_dizzy_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_faint_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_fearcrowd_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_fearpeople_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_fearsep_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_hallucinate_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_hotcold_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_insomnia_pilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_lowenergy_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_memory_pilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_nausea_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_palpexer_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_palprest_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_phobia_pilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_sad_pilt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_lt\ps_tingly_pilt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_anxious_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_dizzy_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_faint_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_fearcrowd_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_fearpeople_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_fearsep_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_hallucinate_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_hotcold_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_insomnia_pia\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_lowenergy_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_memory_pia\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_nausea_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_palpexer_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_palprest_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_phobia_pia\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_sad_pia\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pia\ps_tingly_pia\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_anxious_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_dizzy_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_faint_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_fearcrowd_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_fearpeople_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_fearsep_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_hallucinate_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_hotcold_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_insomnia_pnlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_lowenergy_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_memory_pnlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_nausea_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_palpexer_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_palprest_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_phobia_pnlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_sad_pnlt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\ps_pnlt\ps_tingly_pnlt\Post-acute baseline\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_anxious_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_anxious_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_anxious_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_anxious_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_dizzy_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_dizzy_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_dizzy_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_dizzy_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_faint_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_faint_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_faint_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_faint_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearcrowd_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearcrowd_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearcrowd_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearcrowd_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearpeople_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearpeople_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearpeople_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearpeople_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearsep_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearsep_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearsep_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_fearsep_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hallucinate_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hallucinate_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hallucinate_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hallucinate_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hotcold_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hotcold_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hotcold_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_hotcold_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_insomnia_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_lowenergy_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_lowenergy_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_lowenergy_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_lowenergy_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_memory_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_nausea_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_nausea_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_nausea_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_nausea_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palpexer_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palpexer_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palpexer_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palpexer_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palprest_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palprest_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palprest_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_palprest_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_phobia_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_sad_lt\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_tingly_lt\24_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_tingly_lt\36_month_arm_5\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_tingly_lt\Follow-up month 12\
+\phs003461\RECOVER_Pediatrics\pdsurveys\covid_symptoms\psfu_lt\psfu_tingly_lt\Follow-up month 6\
+\phs003461\RECOVER_Pediatrics\pdsurveys\demographics\demo_birthplace\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\A17839647\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\A17839647\A17788435\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\A17852422\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\A17852422\A17826981\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18911140\A17865126\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18916363\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18916363\A17801150\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18916363\A17801150\A17775660\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18919042\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18919042\A17865043\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18919042\A17865043\A17865055\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18919042\A17865043\A17865055\A17865056\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18905900\A18919042\A17865043\A17865055\A17865056\A17814050\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\A27152453\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\A27152453\A27149766\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\A27152453\A27149766\A27152846\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\A27152453\A27149766\A27154708\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18905984\A17840928\A27152453\A27152040\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18908582\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18908582\A28398863\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18908582\A28398863\A28398464\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18908582\A28398863\A28398464\A28398669\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17815429\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17815429\A17828205\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17815429\A17828205\A34620926\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18919139\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18919139\A17789696\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18919139\A17789696\A17776930\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18908555\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18908555\A17865919\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18908555\A17865919\A17853086\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18919128\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18919128\A17789542\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18919128\A17789542\A17776797\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18919128\A17789542\A17776797\A17866259\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18911163\A18919128\A17789542\A17776797\A17866259\A32093209\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18911022\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18911022\A17786738\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18911022\A17786738\A17825263\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\A32092353\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\A32092353\A32093386\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A18908428\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A18908428\A17839095\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A18911092\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A18911092\A17839069\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A18911092\A17839069\A17813452\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A27150507\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916316\A27150507\A17864418\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916349\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916349\A17775347\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916349\A17775347\A17813753\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A17788127\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A17788127\A17826600\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A17813772\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A17813772\A17826603\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A17813772\A17826603\A17775378\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A18911125\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916341\A18916350\A17800885\A18911125\A18921614\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18906095\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18906095\A17828881\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18906095\A17828881\A17777655\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18906095\A17828881\A17777655\A30953107\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18924502\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18924502\A17777658\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916596\A18924502\A17777658\A28399265\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17816219\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17816219\A17867231\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17816219\A17867231\A27152869\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17828930\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17828930\A17854323\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17828930\A17854323\A17816143\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17841649\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17841649\A17867132\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17841654\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17841654\A17854321\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17867137\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18921837\A17867137\A33169715\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17790533\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17790533\A17790534\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17854422\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17854422\A17841724\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A18908744\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921516\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921516\A18905802\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921516\A18905802\A17838083\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921516\A18905802\A17838083\A17838084\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921535\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921535\A18924200\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921535\A18924200\A17812912\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18921535\A18924200\A17812912\A34621133\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913687\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913687\A27154658\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913687\A27154658\A27155423\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913689\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913689\A17863689\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913689\A17863689\A27154279\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18913689\A17863689\A27154279\A27152801\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18916289\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18916289\A17787165\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18921532\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18921532\A17812769\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20160670\A18921532\A17812769\A17825657\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18916357\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18916357\A17826701\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18916357\A17826701\A17864860\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\A17775426\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\A17775426\A17775427\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\A17775426\A17775427\A17813810\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\A17826658\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924254\A17826658\A17813819\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924257\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924257\A17813981\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A18924257\A17813981\A17788312\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125599\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125599\A20116532\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125599\A20116532\A20116534\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\A10863520\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\A10863520\A10863518\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8340010\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8340010\A8339599\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8340010\A8344286\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8340010\A8344286\A8365579\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8341066\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8341066\A8344317\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8341066\A8344317\A20882264\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8344226\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8344226\A8352972\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8344323\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8344323\A8344325\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8344323\A8344325\A8364209\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352373\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352373\A8339561\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352373\A8339561\A8344204\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352756\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352756\A8341038\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8352756\A8341038\A8352235\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8359072\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8363196\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8363196\A8340253\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8341033\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8341033\A8339576\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8341035\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8352383\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8352767\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378547\A8352767\A8339575\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378573\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378573\A8341046\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378573\A8341046\A8378243\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378580\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8378580\A8342227\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360918\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360918\A8378584\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360918\A8378584\A8378452\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360918\A8378584\A8378452\A8378396\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8344160\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8344160\A8341032\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8341029\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8341029\A20882254\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8341029\A20884233\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8341029\A20885186\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\A20881276\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\A20883201\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\A20884234\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\A20885188\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8344130\A20886189\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8362306\A8360938\A8378204\A8378653\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8358142\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8358142\A8340880\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8358142\A8340880\A8343751\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8360775\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8360775\A8343879\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8352677\A8360775\A8343879\A8343881\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8340273\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8340273\A8356906\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8341440\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8341440\A8354579\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8362390\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359010\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359010\A8345640\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359010\A8345640\A8341403\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359774\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359774\A8352557\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359774\A8352557\A8341461\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8359774\A8352557\A8341461\A20885247\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360779\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360779\A8339789\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360779\A8339789\A8345847\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360779\A8339789\A8345849\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8340173\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8340173\A8341510\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8340173\A8341510\A8341511\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8345921\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8345921\A8341521\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8345923\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8345923\A8352264\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8352460\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360925\A8352460\A8345922\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345873\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345873\A8352181\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345881\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345881\A8341491\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345881\A8341492\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8345881\A8341492\A8341494\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8359720\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8359720\A8352566\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A12966666\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A12966666\A8340394\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A12966666\A8340394\A8341358\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8341322\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8341322\A8345517\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8341322\A8345518\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8341323\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8341324\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8345522\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8345522\A8340196\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8345533\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8357702\A8345533\A8341329\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8340122\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8340122\A8358098\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8340122\A8358098\A20881321\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8340122\A8378068\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8340122\A8378068\A8378143\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8341360\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8358363\A8341360\A8345583\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360927\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360927\A8341381\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360927\A8341381\A8341382\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360927\A8341381\A8341382\A8353954\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8339677\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8339677\A20883238\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8339677\A8345551\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341331\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341333\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341333\A8341334\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341333\A8341335\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341333\A8341336\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8341333\A8341337\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8345541\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8345541\A8364119\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8345541\A8364119\A8341339\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8345552\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354357\A8360929\A8345552\A8345553\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A16970626\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A16970626\A8352510\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A16970626\A8352510\A8340756\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8339915\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8339915\A8340811\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8339915\A8340814\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8340159\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8340159\A8340818\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8359077\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8355447\A8359077\A8352771\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8359904\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8359904\A8342365\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8359904\A8342365\A8340682\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8359904\A8342396\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8359904\A8342396\A8342397\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360922\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360922\A8342759\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360922\A8342759\A8339779\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360924\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360924\A8342903\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360924\A8342903\A8340776\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360924\A8342903\A8340776\A15574664\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8355078\A8360924\A8352554\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348381\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348381\A8348399\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348381\A8348399\A20881512\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348450\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348450\A8341859\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8358370\A8348450\A8341859\A8352395\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8340984\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8340984\A8344023\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8340988\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8340988\A8340994\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8344036\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8344036\A10863071\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359013\A8344036\A10863071\A10863227\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8340328\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8340328\A8345492\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8340384\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8340384\A8352712\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8341316\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359020\A8341316\A8341317\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359777\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359777\A8339689\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8359777\A8339689\A8345314\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8360933\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8360933\A8341268\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359014\A8360933\A8341268\A8339723\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A15574560\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A15574560\A8346027\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A15574560\A8346027\A8346030\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A15574560\A8346027\A8346030\A8339797\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8340204\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8340204\A8341555\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8345961\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8345961\A8341548\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8345991\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8345991\A8345994\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360930\A8345991\A8345994\A8362166\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346067\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346067\A8341608\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346106\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346106\A8340229\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346106\A8340230\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\A8347835\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\A8347835\A8341735\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\A8347835\A8341735\A20882429\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\A8347835\A8341735\A20883447\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8357705\A8347835\A8341735\A20884454\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8341738\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8341738\A8363088\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347921\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347921\A8341743\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347921\A8341743\A20881487\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347933\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347933\A8347935\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347933\A8347935\A8347936\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347959\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347959\A8341746\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347959\A8341748\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\A20885420\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\A8340426\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\A8347969\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\A8358143\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8359025\A8347965\A8363369\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8360919\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8360919\A8348115\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8360919\A8348115\A8341779\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8360919\A8348115\A8348118\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8360919\A8352445\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8347977\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8347977\A8347987\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8347977\A8347994\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8347977\A8347994\A8347996\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348001\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348001\A8341754\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348001\A8341754\A8348006\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\A8342211\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\A8348036\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\A8348036\A8341764\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\A8348036\A8378850\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348028\A8360759\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348040\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348040\A8341767\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359017\A8362672\A8348040\A8341768\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\A15574942\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\A15574942\A15574336\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\A15574942\A15574336\A15574149\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\A15574942\A15574732\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A15574727\A15574942\A15574732\A15574730\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19383980\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19383980\A10862983\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8365623\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8365623\A8379093\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8378864\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8378864\A8378803\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8378870\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8378870\A20881294\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A19384089\A8378871\A8378870\A8379078\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8341116\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8341116\A8352219\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344430\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344430\A8358509\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344434\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344434\A8352259\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344451\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344451\A8344458\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8354358\A8344451\A8344458\A8373000\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8340013\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8340013\A8341242\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8340013\A8341242\A10863411\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8341227\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8341227\A8341228\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8341227\A8341228\A20883221\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8341227\A8345173\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345119\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345119\A8341221\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345119\A8341223\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345143\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345143\A8345144\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345143\A8345144\A8345145\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345143\A8345165\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345143\A8345165\A8341226\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345228\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345228\A8345233\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345228\A8345233\A8345234\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345228\A8345235\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345259\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359015\A8345259\A8363266\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341164\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341164\A8340123\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341164\A8340123\A8344694\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341164\A8340475\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341164\A8340553\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341205\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341205\A8340276\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8341205\A8340276\A8345035\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344466\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344466\A8344470\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344466\A8344470\A8344471\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344700\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344700\A8340218\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344700\A8341169\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344700\A8341169\A8344717\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344999\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344999\A8345008\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8344999\A8345008\A8345012\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8345078\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8345078\A8345106\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8345078\A8345106\A8345112\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359023\A8345078\A8345106\A8345113\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359773\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359773\A8344367\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359773\A8344367\A8341081\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359773\A8344367\A8344373\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8359773\A8344367\A8344373\A10863396\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\A8340460\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\A8340460\A15575362\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\A8340460\A15575362\A15574956\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\A8341106\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359018\A8360932\A8341106\A8352220\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8340392\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8347374\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8347374\A8347375\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8347374\A8347375\A8347376\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8347391\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8359896\A8347391\A8341665\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8340661\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8340661\A8347427\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341698\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341698\A8341699\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341704\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341704\A8347418\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341704\A8347418\A8340333\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341706\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8341706\A8341707\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\A8341691\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\A8341693\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\A8347410\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347415\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347415\A8340334\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347429\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347429\A8341713\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8341672\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8341672\A8347398\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8341672\A8347398\A8340626\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8347405\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8347405\A8340583\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8347407\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360935\A8347407\A8340558\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8343947\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8343947\A8340931\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8343953\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8343953\A8340932\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8352361\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8352361\A8340910\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A15573936\A8352361\A8340910\A20879301\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8359024\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8359024\A8343892\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8359024\A8343892\A8340901\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343988\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343988\A8340953\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343990\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343990\A8340955\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343990\A8340957\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8343990\A8340958\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344000\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344000\A8340970\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344000\A8340970\A8340353\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344003\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344003\A8340381\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344003\A8344005\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344003\A8344005\A8340207\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344006\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344006\A8377369\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344010\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8344010\A8344021\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8378898\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8378898\A8342200\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8378898\A8378897\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8378898\A8378897\A8360748\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359307\A8360936\A8378898\A8378897\A8360941\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8353718\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8353718\A8350311\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8353718\A8350311\A8365229\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8353718\A8350311\A8365229\A20884573\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358362\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358362\A8360108\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358362\A8360108\A20879679\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358362\A8360108\A20881664\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358369\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358369\A8350668\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358369\A8350668\A8350677\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358369\A8350668\A8350677\A8350679\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350202\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350202\A8350215\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\A8341970\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\A8350219\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\A8350219\A8350221\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\A8350222\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8358371\A8350218\A8350222\A8350224\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8359611\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8359611\A8359610\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8359611\A8359610\A8349196\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8359611\A8359610\A8349196\A8349197\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8359611\A8359610\A8349196\A8349197\A8349198\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8363079\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8363079\A8349467\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8363079\A8349467\A8349473\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8363079\A8349467\A8349473\A8349477\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\A8348807\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\A8348807\A18091032\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\A8348807\A18091032\A18090609\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8340308\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341884\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341885\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341889\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341889\A8358558\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341890\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341890\A8355531\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8342189\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8342189\A8379033\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348704\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348704\A8341896\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348704\A8341897\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348704\A8348705\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348704\A8348705\A8340288\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A10862893\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A10862893\A10862872\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A10862893\A18090607\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A16980196\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A16980196\A16984887\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A8340266\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A8340310\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348712\A8348713\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348717\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348717\A8339721\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348717\A8363336\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8340193\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8348721\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8348721\A8340004\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8348721\A8340675\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8352280\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348720\A8352280\A8348723\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8339717\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8339717\A8360785\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8339717\A8363817\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8341915\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8348731\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8348731\A8340214\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\A8339719\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\A8348735\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\A8348735\A8378133\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357720\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357721\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357722\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357723\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357725\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357726\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357727\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F01-F09) Ment~gc6p\(F06) Other me~urtz\(F06.3) Mood d~5elo\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F01-F09) Ment~gc6p\(F06) Other me~urtz\(F06.3) Mood d~5elo\(F06.30) Mood~cpim\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F31) Bipolar~e6m0\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F31) Bipolar~e6m0\(F31.7) Bipola~gn3q\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F31) Bipolar~e6m0\(F31.7) Bipola~gn3q\(F31.76) Bipol~m1y5\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F32) Major de~5guf\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F32) Major de~5guf\(F32.4) Major~p5m3\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F33) Major de~8hsm\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F33) Major de~8hsm\(F33.1) Major~uyhv\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F33) Major de~8hsm\(F33.4) Major~qq7c\
+\phs003461\RECOVER_pediatric\EHR\ConditionOccurence\Diagnoses\(F01-F99) Ment~44ly\(F30-F39) Mood~7bsi\(F33) Major de~8hsm\(F33.4) Major~qq7c\(F33.41) Major~mu0v\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18918864\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18918864\A17875246\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18918864\A17875246\A17811571\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18918864\A17875246\A17811571\A17862456\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18918864\A17875246\A17811571\A17862456\Antibody measurement(S-4149355)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17777785\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17777785\A17829012\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17777785\A17829012\A32091980\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17777785\A17829012\A32093217\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18906118\A17777785\A17829012\A32093217\Measurement of liver enzyme(S-4155237)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8354417\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8354417\Type 1 hypersensitivity skin test(S-4091110)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8364511\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8364511\A8378197\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357150\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357150\A8357017\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357150\A8357017\Venereal disease screening(S-4064905)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357153\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357153\A8357033\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357153\A8357033\Iron deficiency screening(S-4064375)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357153\A8357048\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357153\A8357048\Anemia screening(S-4062491)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357027\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357027\Diabetes mellitus screening(S-4064918)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357046\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357046\Obesity screening(S-4149383)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357049\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357049\A8377311\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357049\A8377311\Hyperlipidemia screening(S-4152047)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357049\A8377319\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357049\A8377319\Endocrine/metabolic screening(S-4149382)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357062\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357154\A8357062\Thyroid disorder screening(S-4062488)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357155\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357155\A20883650\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357155\A20883650\Screening for malignant neoplasm of cervix(S-4062484)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357158\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357158\A8357025\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348742\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348742\A8348745\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348742\A8348745\Enzyme measurement(S-4046263)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348770\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348770\A8348790\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348770\A8348790\Hepatic function panel(S-4098135)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8378426\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8378426\A8348796\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18127690\A18321997\A18283639\A18361016\A18322301\A28282882\A27460375\Influenza virus A and B RNA Identifier in Specimen by NAA with probe detection(S-3048504)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18127690\A18321997\A18360838\A18322187\A28290451\A27131723\HIV 1+2 Ab and HIV1 p24 Ag Identifier in Serum, Plasma or Blood by Rapid immunoassay(S-46235448)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18205694\A18360520\A18359882\A18362031\A22777269\A18266281\Testosterone measurement, total(S-4309944)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18205694\A18399985\A18321322\A18243926\A22760046\A18386293\Measurement of ionized calcium in blood specimen(S-46272910)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18246097\A18129387\A18179801\Microscopic observation Identifier in Cervix by Cyto stain.thin prep(S-3018006)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18322541\A18206717\A18166817\A18167122\A28286504\A27119891\Chlamydia trachomatis+Neisseria gonorrhoeae DNA Presence in Specimen by NAA with probe detection(S-3036736)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18322541\A18206717\A18166817\A18167122\A28286504\A27129671\Chlamydia trachomatis+Neisseria gonorrhoeae DNA Presence in Specimen by Probe with signal amplification(S-3044125)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18322541\A18206717\A18166817\A18167122\A28297967\A27145690\Chlamydia trachomatis+Neisseria gonorrhoeae DNA Presence in Urine by NAA with probe detection(S-3045281)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A18322541\A18206717\A18206942\A18244238\A22741931\A27116761\Cryptosporidium sp Presence in Specimen by Acid fast stain(S-3034361)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A28297684\A18331630\Quantitative measurement of follicle stimulating hormone in baseline serum or plasma specimen(S-40484118)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A28297684\A19513548\Chlamydia trachomatis and Neisseria gonorrhoeae rRNA panel - Specimen by NAA with probe detection(S-40766734)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A28297684\A21132100\Chlamydia trachomatis and Neisseria gonorrhoeae DNA panel - Specimen(S-43055688)\
+\phs003461\RECOVER_pediatric\EHR\Measurement\ACT\Lab\LOINC\V2_2018AA\A6321000\A23478825\A28298479\A28297684\A27453569\HIV 1 and 2 Ab and HIV 1 p24 Ag panel - Serum or Plasma by Immunoassay(S-42527815)\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17776953\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17776953\A17789726\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18908579\A18916487\A17776953\A17815466\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\A17862494\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\A17862494\A17862496\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\A17862494\A17862496\A17849907\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\A17862494\A17875277\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908288\A17862494\A17875277\A17862495\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908291\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908291\A17875353\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18908291\A17875353\A17811673\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18913595\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18913595\A17798847\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18913595\A17798847\A17862655\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18913595\A17798847\A17862655\A28398716\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A18913595\A17798847\A17862655\A28398716\A28399118\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A27153708\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A27153708\A17849900\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A27153708\A17849900\A17862492\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916190\A27153708\A17849900\A17862492\A29592509\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\A32092353\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18916265\A18924168\A17786799\A17774021\A32092353\A32093386\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18911369\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18911369\A17803282\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18911369\A17803282\A17841670\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17790528\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17790528\A17828995\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A18919275\A18924508\A17790528\A17828995\A17854408\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125645\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125645\A17826834\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125645\A17826834\A27152435\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD10\V2_2018AA\A20098492\A20161433\A20125645\A17826834\A27152435\A27150527\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A16973088\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A16973088\A8357701\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A16973088\A8357701\A8355961\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A16973088\A8357701\A8355961\A8342074\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8354872\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8354872\A20884654\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A10862896\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A10862896\A10863317\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A20883647\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8364511\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10862965\A8357149\A8364511\A8378560\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\A10863520\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A10863052\A10863521\A10863520\A10863518\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A15574264\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A15574264\A15575478\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A15574264\A15575478\A15575477\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8360240\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8360240\A8357122\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8360240\A8357122\A8357124\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362294\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362294\A12977012\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362294\A12977012\A8359350\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362294\A12977012\A8359350\A20879737\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362294\A12977012\A8359350\A20886621\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8354938\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8354938\A8342013\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\A20885597\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\A8359345\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\A8359345\A20884637\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\A8359367\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362295\A8359339\A8359367\A20879721\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8354530\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8354530\A8355306\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8355013\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8355013\A8342041\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8356362\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8356362\A8356768\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8378077\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362296\A8378077\A8354423\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362297\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362297\A8356765\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362297\A8356765\A8356761\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362299\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362299\A8355715\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362299\A8355715\A20881696\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362299\A8355715\A20882611\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\A8354687\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\A8354687\A8354690\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\A8356265\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\A8356265\A8356270\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A18090759\A8362300\A8356265\A8356272\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A19383881\A8360778\A8359072\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8341440\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A19384330\A8341434\A8341440\A8354579\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8359720\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8354356\A8360926\A8359720\A8352566\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8341620\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8341620\A8346110\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8341620\A8346112\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346088\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359016\A8360931\A8346088\A8341614\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359019\A8360928\A8347409\A8347411\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8360921\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8360921\A8358507\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8359898\A8360921\A8358507\A8364376\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\A8348807\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8359895\A8348807\A8359032\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348798\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8360780\A8348798\A8348801\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A15574410\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A15574410\A15574202\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341889\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341889\A8365503\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341890\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348697\A8341890\A10862922\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348699\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348699\A8341894\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348709\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348709\A8341900\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348717\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348717\A8363632\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8348731\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348727\A8348731\A8340214\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\A8341917\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348733\A8341917\A8339718\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357721\
+\phs003461\RECOVER_pediatric\EHR\Observation\ACT\Diagnosis\ICD9\V2_2018AA\A18090800\A8359006\A8363086\A8363085\A8348739\A8352146\A8357725\
+\phs003461\RECOVER_pediatric\EHR\Visit\ACT\Visit Details\Visit type\Inpatient visit\
+\phs003461\RECOVER_pediatric\EHR\Visit\ACT\Visit Details\Visit type\Inpatient visit\OMOPID_9201\
