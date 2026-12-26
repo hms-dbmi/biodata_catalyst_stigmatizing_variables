@@ -1,0 +1,16 @@
+name: check-lists
+
+on:
+  push:
+    paths:
+      - "stigmatizing_terms/**"
+  pull_request:
+    paths:
+      - "stigmatizing_terms/**"
+
+jobs:
+  check-lists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 stigmatizing_terms/check_lists.py

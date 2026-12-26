@@ -27,4 +27,6 @@ stigmatizing_terms.csv - terms that when found in a variable's description/id/va
 
 manual_tracking.csv - a list of variable concept paths that have been manually reviewed, and the decision made for each of them
 
+A path is never on both the remove list (conceptsToRemove.txt) and the approved list (approved_concepts.txt); `python3 stigmatizing_terms/check_lists.py` checks it, and that every user-added path is on the remove list.
+
 FOR QA: the postrun_qa.py script contains the section labeled "Keyword sets". Terms updated in this fields will reflect the filtering
